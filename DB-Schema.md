@@ -37,3 +37,4 @@
 #### BATCH_PROGRESS
 
 * BATCH_TYPE : Search/NewBook/BestSeller/Recommend
+* BATCH_STATE : R(Ready)/P(Processing)/F(Finish)
