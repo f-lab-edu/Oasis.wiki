@@ -78,15 +78,8 @@
 
   * method : POST
   * url : /book/insert
-  * param : access-token, title, author, publisher, publish_date, image_url, description, category_id
+  * param : access-token, title, author, publisher, translator, publish_date, image_url, description, category_id
   * return : -
-
-### Introduce
-
-  * method : POST
-  * url : /book/intro
-  * param : access-token, content_type[new_book | best_seller | recommend]
-  * return : book_array(title, author, publisher, publish_date, image_url, description, category_id)
 
 ### Book Search
 
@@ -96,6 +89,16 @@
   * return : book_array(title, author, publisher, image_url)
 
 
+## Home
+
+### Suggestion
+
+  * method : POST
+  * url : /home/suggestion
+  * param : access-token, suggestion_type[new_book | best_seller | recommend]
+  * return : book_array(title, author, publisher, translator, publish_date, image_url, description, category_name)
+
+
 ## Feed
 
 ### 게시물 목록
@@ -103,7 +106,7 @@
   * method : POST
   * url : /feed/{all | interest | user}
   * param : access-token, email
-  * return : feed_array(title, author, publisher, publish_date, image_url, description, category_id, report)
+  * return : feed_array(title, author, publisher, translator, publish_date, image_url, description, category_id, report)
 
 ### 게시물 수정
 
