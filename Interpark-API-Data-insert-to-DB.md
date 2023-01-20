@@ -23,6 +23,12 @@ String keyword = cho[3] + joong[1] + jong[0];
 String searchWord = Normalizer.normalize(keyword, Normalizer.Form.NFC);
 ```
 
+### 카테고리별 책 검색 진행 상황에 저장할 정보
+
+* 검색 진행 중인 글자
+* 총 페이지 번호
+* 진행 중인 페이지 번호
+
 
 ## 추천/신간/베스트 도서
 
@@ -58,9 +64,3 @@ Query String : key={인증키}&categoryId={카테고리}&output=json
 * 인터파크에서 제공하는 책 데이터 추가/변경/삭제로 인해 API 결과값이 변경될 가능성이 있다. 그래서 파일에 검색된 책 목록들을 저장하여 빠르게 처리할 수 있도록 한다.
 * 배치주기는 1일로 한다.
 * Slack Bot API를 활용해 배치 진행 상황을 Slack 모니터링 채널에 올린다.
-
-### 카테고리별 책 검색 진행 상황에 저장할 정보
-
-* 검색 진행 중인 글자
-* 총 페이지 번호
-* 진행 중인 페이지 번호
