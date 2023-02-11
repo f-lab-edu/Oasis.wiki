@@ -20,13 +20,17 @@
 
 * SUGGESTION_TYPE : NewBook/BestSeller/Recommend 중 Home 화면에 제공할 데이터 타입.
 
+#### BOOK_CATEGORY
+
+* CATEGORY_ID : 도서의 카테고리(소설, 시/에세이, 예술/대중문화 등)를 분류하는 코드
+
 #### USER_INFO
 
 * UID : User Email
 
 #### USER_RELATION
 
-* RELATION_USER : User와 Follower/Black List/Not Suggest 중 하나의 관계를 가진 User의 UID
+* RELATION_USER : User와 Follower/Black List 중 하나의 관계를 가진 User의 UID
 * RELATION_TYPE : Follower/BlackList/NotSuggest
 
 #### FEED_COMMENT
