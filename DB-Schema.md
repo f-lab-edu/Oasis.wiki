@@ -1,6 +1,6 @@
 ## ERD
 
-<img width="1553" alt="schema" src="https://user-images.githubusercontent.com/43961064/218383608-47c336a9-26b4-44d0-a5de-972860e2daf7.png">
+<img width="1581" alt="schema" src="https://user-images.githubusercontent.com/43961064/218396501-5287d3df-8547-4b96-a6d4-d6f45d0951cc.png">
 
 ### One to Many Relation ID
 
