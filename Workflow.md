@@ -7,11 +7,11 @@
 
 ### 기본 절차
 
-<img width="781" alt="스크린샷 2022-12-20 오전 2 42 39" src="https://user-images.githubusercontent.com/43961064/208487234-2fe1f384-3490-455c-bedc-2e46fe977bd3.png">
+<img width="726" alt="스크린샷 2023-02-21 오후 11 26 22" src="https://user-images.githubusercontent.com/43961064/220372255-0afe2f0b-5b97-4f9c-9616-82fcb954dcfd.png">
 
 ### Google API
 
-<img width="1173" alt="스크린샷 2022-12-20 오후 5 42 36" src="https://user-images.githubusercontent.com/43961064/208622864-31bbc6aa-fe37-456e-a88a-d67f656269dc.png">
+<img width="1062" alt="스크린샷 2023-02-21 오후 11 27 35" src="https://user-images.githubusercontent.com/43961064/220372301-8adb9765-d476-4087-a2db-5dff8cb46cc0.png">
 
 
 ## 로그인 및 비밀번호 찾기
