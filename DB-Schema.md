@@ -1,6 +1,6 @@
 ## ERD
 
-<img width="1577" alt="스크린샷 2023-02-21 오후 7 00 31" src="https://user-images.githubusercontent.com/43961064/220312827-cc1d5daa-75dd-4dee-b0cb-ee73c71d2869.png">
+<img width="1577" alt="스크린샷 2023-02-21 오후 11 19 17" src="https://user-images.githubusercontent.com/43961064/220370350-236343bc-b969-4a96-93af-8d08f269ce55.png">
 
 ### One to Many Relation ID
 
