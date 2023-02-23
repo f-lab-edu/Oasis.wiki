@@ -1,7 +1,8 @@
 ## 기본 옵션
 
-* prefix : /api/{version}/
+* prefix : /api
 * data-type : json
+
 
 ## Account
 
@@ -53,22 +54,15 @@
 ### 기본 로그인
 
   * method : POST
-  * url : /auth/login
-  * param : email, password(encryption)
+  * url : /auth/login/default
+  * param : uid(email), password
   * return : access-token, refresh-token
-
-### token 인증
-
-  * method : POST
-  * url : /auth/token
-  * param : access-token
-  * return : true, false
 
 ### token 재발급
 
   * method : POST
-  * url : /auth/token/refresh
-  * param : access-token, refresh-token
+  * url : /auth/refresh
+  * param : refresh-token
   * return : access-token, refresh-token
 
 
