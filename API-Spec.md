@@ -54,16 +54,15 @@
 ### 기본 로그인
 
   * method : POST
-  * url : /auth/login/default
+  * url : /auth/login-default
   * param : uid(email), password
   * return : access-token, refresh-token
 
-### token 재발급
+### 구글 로그인
 
   * method : POST
-  * url : /auth/refresh
-  * param : refresh-token
-  * return : access-token, refresh-token
+  * url : /auth/login-google
+  * return : google login url
 
 
 ## Book
