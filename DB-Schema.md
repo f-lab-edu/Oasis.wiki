@@ -3,7 +3,7 @@
 
 ## Book Schema ERD
 
-<img width="1058" alt="스크린샷 2023-04-04 오후 11 44 39" src="https://user-images.githubusercontent.com/43961064/229830089-82e4aa07-df13-4a88-aade-c439ba6ce804.png">
+<img width="1162" alt="스크린샷 2023-04-05 오후 9 25 02" src="https://user-images.githubusercontent.com/43961064/230079868-d9462c42-96db-4836-b815-f35acbbd4d04.png">
 
 ### BOOK_LIST
 
@@ -26,7 +26,7 @@
 
 ## User Schema ERD
 
-<img width="1051" alt="스크린샷 2023-04-04 오후 11 43 59" src="https://user-images.githubusercontent.com/43961064/229831121-3c080426-adad-4d84-8564-22c1c36bbfa9.png">
+<img width="1148" alt="스크린샷 2023-04-05 오후 9 25 20" src="https://user-images.githubusercontent.com/43961064/230079909-8c90f657-c842-4d27-9ee0-8720205fd40e.png">
 
 ### USER_INFO
 
@@ -41,7 +41,7 @@
 
 ## Feed Schema ERD
 
-<img width="388" alt="스크린샷 2023-04-05 오전 2 39 37" src="https://user-images.githubusercontent.com/43961064/229873457-19b6a436-c87c-4229-9ded-93b83ea3cdf0.png">
+<img width="444" alt="스크린샷 2023-04-05 오후 9 25 37" src="https://user-images.githubusercontent.com/43961064/230079933-d2273810-ef75-4ae3-aebd-33660bc5a247.png">
 
 ### FEED
 
