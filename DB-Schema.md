@@ -41,7 +41,7 @@
 
 ## Feed Schema ERD
 
-<img width="444" alt="스크린샷 2023-04-05 오후 9 25 37" src="https://user-images.githubusercontent.com/43961064/230079933-d2273810-ef75-4ae3-aebd-33660bc5a247.png">
+<img width="431" alt="스크린샷 2023-04-06 오후 7 13 46" src="https://user-images.githubusercontent.com/43961064/230347901-69470c2f-fe13-4704-a576-fd6d4ad90032.png">
 
 ### FEED
 
