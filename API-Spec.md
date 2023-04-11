@@ -16,7 +16,7 @@
 ### 가입 요청
 
   * method : POST
-  * url : /account/join
+  * url : /account/join/default
   * param : email, nickname, password(encryption), introduce, category_id_array
   * return : access-token, refreh-token
 
@@ -54,14 +54,14 @@
 ### 기본 로그인
 
   * method : POST
-  * url : /auth/login-default
+  * url : /auth/login/default
   * param : uid(email), password
   * return : access-token, refresh-token
 
 ### 구글 로그인
 
   * method : POST
-  * url : /auth/login-google
+  * url : /auth/login/google
   * return : google login url
 
 
