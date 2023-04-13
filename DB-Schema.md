@@ -1,5 +1,7 @@
-> * ***추후 샤딩이 될 경우를 고려하여 Book, User, Feed Schema 3가지로 분리하여 관리한다.***<br>
+> * ***고정 데이터를 가진 Book Schema와 유동적인 데이터를 가진 User Schema 2가지로 분리하여 관리한다.***<br>
+>   * 비용 상의 문제로 DB를 여러개 띄울 수 없어 호스트 내에서 DB를 분리하여 관리한다.
 > * ***Book Category 정보는 변경될 여지가 없는 데이터이므로 Enum으로 관리한다.***
+> * ***샤딩이 필요할 경우 User 단위로 나누고, Dictionary Base 샤딩 방식을 활용하여 유저 데이터가 존재하는 DB를 추적할 수 있게 한다.***
 
 ## Book Schema ERD
 
@@ -26,7 +28,7 @@
 
 ## User Schema ERD
 
-<img width="1148" alt="스크린샷 2023-04-05 오후 9 25 20" src="https://user-images.githubusercontent.com/43961064/230079909-8c90f657-c842-4d27-9ee0-8720205fd40e.png">
+<img width="1498" alt="스크린샷 2023-04-14 오전 12 10 20" src="https://user-images.githubusercontent.com/43961064/231822194-6d7574b1-223e-4e49-888b-bca10bfaaf98.png">
 
 ### USER_INFO
 
@@ -37,21 +39,15 @@
 * RELATION_USER : User와 Follower/Black List 중 하나의 관계를 가진 User의 UID
 * RELATION_TYPE : Follower/BlackList
 
-<br>
-
-## Feed Schema ERD
-
-<img width="431" alt="스크린샷 2023-04-06 오후 7 13 46" src="https://user-images.githubusercontent.com/43961064/230347901-69470c2f-fe13-4704-a576-fd6d4ad90032.png">
-
 ### FEED
 
-* FEED_ID : auto_increment로 관리
+* FEED_ID : UID별로 sequencing한다.
 * FEED 화면에서는 FEED_ID를 활용한 Range 조회
 * 프로필 화면에서는 UID를 활용한 Range 조회
 
 ### COMMENT
 
-* COMMENT_ID : auto_increment로 관리
 * COMMENT_TYPE : 0 - comment, 1 - reply
 * COMMENT_GROUP : comment와 reply 1set가 group 1개
-* UID의 INDEX는 특정 유저의 정보를 수정하거나 삭제해야할 때 사용
+* COMMENT_UID의 INDEX는 특정 유저의 정보를 수정하거나 삭제해야할 때 사용
+* COMMENT_UID는 샤딩이 되면 USER_INFO 테이블을 참조할 수 없는 케이스들이 발생하기 때문에 외래키 제약조건을 사용하지 않음
