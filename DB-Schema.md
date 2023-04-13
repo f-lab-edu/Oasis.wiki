@@ -51,4 +51,4 @@
 * COMMENT_TYPE : 0 - comment, 1 - reply
 * COMMENT_GROUP : comment와 reply 1set가 group 1개
 * COMMENT_UID의 INDEX는 특정 유저의 정보를 수정하거나 삭제해야할 때 사용
-* COMMENT_UID는 샤딩이 되면 USER_INFO 테이블을 참조할 수 없는 케이스들이 발생하기 때문에 외래키 제약조건을 사용하지 않음
+* COMMENT_UID는 샤딩이 되면 USER_INFO 테이블을 참조할 수 없는 케이스들이 발생하기 때문에 외래키 제약조건을 설정하지 않음
