@@ -1,7 +1,8 @@
 > * ***고정 데이터를 가진 Book Schema와 유동적인 데이터를 가진 User Schema 2가지로 분리하여 관리한다.***<br>
 >   * 비용 상의 문제로 DB를 여러개 띄울 수 없어 호스트 내에서 DB를 분리하여 관리한다.
 > * ***Book Category 정보는 변경될 여지가 없는 데이터이므로 Enum으로 관리한다.***
-> * ***샤딩이 필요할 경우 User 단위로 나누고, Dictionary Base 샤딩 방식을 활용하여 유저 데이터가 존재하는 DB를 추적할 수 있게 한다.***
+> * ***Book Schema에서 샤딩이 필요할 경우 BOOK_ID 단위로 나누고, Dictionary Base 샤딩 방식을 활용하여 책 데이터가 존재하는 DB를 추적할 수 있게 한다.***
+> * ***User Schema에서 샤딩이 필요할 경우 USER 단위로 나누고, Dictionary Base 샤딩 방식을 활용하여 유저 데이터가 존재하는 DB를 추적할 수 있게 한다.***
 
 ## Book Schema ERD
 
