@@ -15,10 +15,7 @@
 ### BOOK_SUGGESTION
 
 * SUGGESTION_TYPE : NewBook/BestSeller/Recommend 중 Home 화면에 제공할 데이터 타입.
-
-### BOOK_CATEGORY
-
-* BOOK_CATEGORY_ID : 도서의 카테고리(소설, 시/에세이, 예술/대중문화 등)를 분류하는 코드
+* BOOK_ID의 외래키 제약 조건에 Delete Cascade 설정
 
 ### BATCH_PROGRESS
 
@@ -29,23 +26,26 @@
 
 ## User Schema ERD
 
-<img width="1498" alt="스크린샷 2023-04-14 오전 12 10 20" src="https://user-images.githubusercontent.com/43961064/231822194-6d7574b1-223e-4e49-888b-bca10bfaaf98.png">
+<img width="1454" alt="스크린샷 2023-04-14 오후 4 46 36" src="https://user-images.githubusercontent.com/43961064/231979033-cd351f8c-7763-49b9-ba49-c3f8f13f6ed0.png">
 
 ### USER_INFO
 
 * UID : User Email
+* UID의 외래키 제약 조건에 Delete Cascade 설정
 
 ### USER_RELATION
 
 * RELATION_USER : User와 Follower/Black List 중 하나의 관계를 가진 User의 UID
 * RELATION_TYPE : Follower/BlackList
+* UID의 외래키 제약 조건에 Delete Cascade 설정
 
 ### FEED
 
 * FEED_ID : UID별로 sequencing한다.
 * FEED 화면에서는 FEED_ID를 활용한 Range 조회
 * 프로필 화면에서는 UID를 활용한 Range 조회
-* BOOK_ID는 Book Schema와 물리적으로 독립되어 있으므로 외래키 제약 조건을 설정하지 않는다.
+* BOOK_ID는 Book Schema와 물리적으로 독립되어 있으므로 외래키 제약 조건을 설정하지 않음
+* UID의 외래키 제약 조건에 Delete Cascade 설정
 
 ### COMMENT
 
@@ -53,3 +53,4 @@
 * COMMENT_GROUP : comment와 reply 1set가 group 1개
 * COMMENT_UID의 INDEX는 특정 유저의 정보를 수정하거나 삭제해야할 때 사용
 * COMMENT_UID는 샤딩이 되면 USER_INFO 테이블을 참조할 수 없는 케이스들이 발생하기 때문에 외래키 제약조건을 설정하지 않음
+* (FEED_UID, FEED_ID)의 외래키 제약 조건에 Delete Cascade 설정
