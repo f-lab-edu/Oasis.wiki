@@ -45,6 +45,7 @@
 * FEED_ID : UID별로 sequencing한다.
 * FEED 화면에서는 FEED_ID를 활용한 Range 조회
 * 프로필 화면에서는 UID를 활용한 Range 조회
+* BOOK_ID는 Book Schema와 물리적으로 독립되어 있으므로 외래키 제약 조건을 설정하지 않는다.
 
 ### COMMENT
 
