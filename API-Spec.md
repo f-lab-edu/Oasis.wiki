@@ -121,7 +121,7 @@
   * method : PATCH
   * url : /feeds/update
   * cookie : access-token, refresh-token
-  * param : post_id, report
+  * param : feed_id, report
   * return : -
 
 ## Follow
