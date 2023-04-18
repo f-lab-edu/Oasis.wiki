@@ -18,26 +18,28 @@
   * method : POST
   * url : /account/join/default
   * param : email, nickname, password(encryption), introduce, category_id_array
-  * return : access-token, refreh-token
+  * return : -
 
 ### 가입 요청(Social API)
 
   * method : POST
   * url : /account/join/social
   * param : email, nickname, introduce, category_id_array
-  * return : access-token, refreh-token
+  * return : -
 
 ### 정보 요청
 
   * method : POST
   * url : /account/info
-  * param : email, access-token
+  * cookie : access-token, refresh-token
+  * param : email
   * return : nickname, introduce, category_id_array, access-token
 
 ### 정보 수정
 
   * method : PATCH
   * url : /account/modify
+  * cookie : access-token, refresh-token
   * param : email, introduce, category_id_array, access-token
   * return : -
 
@@ -45,7 +47,8 @@
 
   * method : POST
   * url : /account/find
-  * param : access-token, email
+  * cookie : access-token, refresh-token
+  * param : email
   * return : true, false
 
 
@@ -71,14 +74,16 @@
 
   * method : POST
   * url : /book/insert
-  * param : access-token, title, author, publisher, translator, publish_date, image_url, description, category_id
+  * cookie : access-token, refresh-token
+  * param : title, author, publisher, translator, publish_date, image_url, description, category_id
   * return : -
 
 ### Book Search
 
   * method : POST
   * url : /book/search
-  * param : access-token, title
+  * cookie : access-token, refresh-token
+  * param : title
   * return : book_array(title, author, publisher, image_url)
 
 
@@ -88,24 +93,35 @@
 
   * method : POST
   * url : /home/suggestion
-  * param : access-token, suggestion_type[new_book | best_seller | recommend]
+  * cookie : access-token, refresh-token
+  * param : suggestion_type[new_book | best_seller | recommend]
   * return : book_array(title, author, publisher, translator, publish_date, image_url, description, category_name)
 
 
 ## Feed
 
-### 게시물 목록
+### 게시물 작성
 
   * method : POST
-  * url : /feed/{all | interest | user}
-  * param : access-token, email
-  * return : feed_array(title, author, publisher, translator, publish_date, image_url, description, category_id, report)
+  * url : /feeds/update
+  * cookie : access-token, refresh-token
+  * param : uid, book_id, report
+  * return : -
+
+### 게시물 목록
+
+  * method : GET
+  * url : /feeds/{all | interest | user}
+  * cookie : access-token, refresh-token
+  * param : email
+  * return : feed_array(title, author, publisher, translator, publish_date, image_url, description, category_name, report)
 
 ### 게시물 수정
 
   * method : PATCH
-  * url : /feed/update
-  * param : access-token, post_id, report
+  * url : /feeds/update
+  * cookie : access-token, refresh-token
+  * param : post_id, report
   * return : -
 
 ## Follow
@@ -114,42 +130,24 @@
 
   * method : POST
   * url : /follow
-  * param : access-token, email
+  * cookie : access-token, refresh-token
+  * param : email
   * return : user_array(email[hidden], nickname, avatar_url)
 
 ### 팔로잉
 
   * method : POST
   * url : /follow/add
-  * param : access-token, my_email, following_email
+  * cookie : access-token, refresh-token
+  * param : uid, relation_user
   * return : -
 
 ### 팔로잉 취소
 
-  * method : POST
+  * method : DELETE
   * url : /follow/remove
-  * param : access-token, my_email, following_email
-  * return : -
-
-### 추천 제외 목록
-
-  * method : POST
-  * url : /follow/no_suggest
-  * param : access-token, email
-  * return : user_array(email[hidden], nickname, avatar_url)
-
-### 추천 제외 추가
-
-  * method : POST
-  * url : /follow/no_suggest/add
-  * param : access-token, my_email, suggested_user_email
-  * return : -
-
-### 추천 제외 삭제
-
-  * method : POST
-  * url : /follow/no_suggest/remove
-  * param : access-token, my_email, suggested_user_email
+  * cookie : access-token, refresh-token
+  * param : uid, relation_user
   * return : -
 
 
@@ -159,19 +157,22 @@
 
   * method : POST
   * url : /black_list
-  * param : access-token, email
-  * return : user_array(email[hidden], nickname, avatar_url)
+  * cookie : access-token, refresh-token
+  * param : email
+  * return : user_array(uid, nickname, avatar_url)
 
 ### 차단 목록 추가
 
   * method : POST
   * url : /black_list/add
-  * param : access-token, my_email, black_list_email
+  * cookie : access-token, refresh-token
+  * param : uid, relation_user
   * return : -
 
 ### 차단 목록 삭제
 
   * method : DELETE
   * url : /black_list/remove
-  * param : access-token, my_email, black_list_email
+  * cookie : access-token, refresh-token
+  * param : uid, relation_user
   * return : -
