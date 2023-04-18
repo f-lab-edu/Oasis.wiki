@@ -103,7 +103,7 @@
 ### 게시물 작성
 
   * method : POST
-  * url : /feeds/update
+  * url : /feeds/write
   * cookie : access-token, refresh-token
   * param : uid, book_id, report
   * return : -
