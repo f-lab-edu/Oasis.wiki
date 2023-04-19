@@ -6,7 +6,7 @@
 
 ## Book Schema ERD
 
-<img width="1162" alt="스크린샷 2023-04-05 오후 9 25 02" src="https://user-images.githubusercontent.com/43961064/230079868-d9462c42-96db-4836-b815-f35acbbd4d04.png">
+<img width="1082" alt="스크린샷 2023-04-19 오후 4 17 30" src="https://user-images.githubusercontent.com/43961064/232997644-5f0deafa-d5d3-4b62-b93a-5f18134ea3c8.png">
 
 ### BOOK_LIST
 
