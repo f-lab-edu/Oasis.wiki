@@ -73,15 +73,15 @@
 ### Insert
 
   * method : POST
-  * url : /book/insert
+  * url : /books/insert
   * cookie : access-token, refresh-token
   * param : title, author, publisher, translator, publish_date, image_url, description, category_id
   * return : -
 
 ### Book Search
 
-  * method : POST
-  * url : /book/search
+  * method : GET
+  * url : /books/search
   * cookie : access-token, refresh-token
   * param : title
   * return : book_array(title, author, publisher, image_url)
