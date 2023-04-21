@@ -126,11 +126,55 @@
 
 ### 게시물 삭제
 
-  * method : DELETE
+  * method : DELETE
   * url : /feeds/{uid}/{feed_id}
   * cookie : access-token, refresh-token
   * param : -
   * return : -
+
+
+## Comment
+
+### 댓글 작성
+
+  * method : POST
+  * url : /comments/{uid}/{feed_id}
+  * cookie : access-token, refresh-token
+  * param : comment_uid, comment
+  * return : -
+
+### 답글 작성
+
+  * method : POST
+  * url : /comments/{uid}/{feed_id}/{comment_group}
+  * cookie : access-token, refresh-token
+  * param : comment
+  * return : -
+
+### 댓글 목록
+
+  * method : GET
+  * url : /comments/{uid}/{feed_id}
+  * cookie : access-token, refresh-token
+  * param : path variable
+  * return : comment_array(comment_group, comment_type, comment_uid, write_date, comment, comment_like)
+
+### 댓글 수정
+
+  * method : PATCH
+  * url : /comments/{uid}/{feed_id}/{comment_group}/{comment_type}
+  * cookie : access-token, refresh-token
+  * param : comment
+  * return : -
+
+### 댓글 삭제
+
+  * method : DELETE
+  * url : /comments/{uid}/{feed_id}/{comment_group}/{comment_type}
+  * cookie : access-token, refresh-token
+  * param : -
+  * return : -
+
 
 ## Follow
 
