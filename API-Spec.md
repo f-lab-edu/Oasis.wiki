@@ -81,9 +81,9 @@
 ### Book Search
 
   * method : GET
-  * url : /books/search
+  * url : /books/{keyword}
   * cookie : access-token, refresh-token
-  * param : title
+  * param : path variable
   * return : book_array(title, author, publisher, image_url)
 
 
