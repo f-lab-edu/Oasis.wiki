@@ -103,25 +103,25 @@
 ### 게시물 작성
 
   * method : POST
-  * url : /feeds/write
+  * url : /feeds/{uid}
   * cookie : access-token, refresh-token
-  * param : uid, book_id, report
+  * param : book_id, report
   * return : -
 
 ### 게시물 목록
 
   * method : GET
-  * url : /feeds/{all | interest | user}
+  * url : /feeds/{uid}
   * cookie : access-token, refresh-token
-  * param : email
+  * param : path variable
   * return : feed_array(title, author, publisher, translator, publish_date, image_url, description, category_name, report)
 
 ### 게시물 수정
 
   * method : PATCH
-  * url : /feeds/update
+  * url : /feeds/{uid}/{feed_id}
   * cookie : access-token, refresh-token
-  * param : feed_id, report
+  * param : report
   * return : -
 
 ## Follow
