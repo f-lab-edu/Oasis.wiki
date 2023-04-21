@@ -124,6 +124,14 @@
   * param : report
   * return : -
 
+### 게시물 삭제
+
+  * method : DELETE
+  * url : /feeds/{uid}/{feed_id}
+  * cookie : access-token, refresh-token
+  * param : -
+  * return : -
+
 ## Follow
 
 ### 추천
