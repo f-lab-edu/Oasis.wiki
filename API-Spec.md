@@ -113,7 +113,7 @@
   * method : GET
   * url : /users/feeds
   * cookie : access-token, refresh-token
-  * param : uid
+  * param : -
   * return : feed_array(title, author, publisher, translator, publish_date, image_url, description, category_name, report)
 
 ### 게시물 수정
@@ -121,7 +121,7 @@
   * method : PATCH
   * url : /users/feed
   * cookie : access-token, refresh-token
-  * param : uid, feed_id, report
+  * param : feed_id, report
   * return : -
 
 ### 게시물 삭제
@@ -129,7 +129,7 @@
   * method : DELETE
   * url : /users/feed
   * cookie : access-token, refresh-token
-  * param : uid, feed_id
+  * param : feed_id
   * return : -
 
 
