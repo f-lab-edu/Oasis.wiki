@@ -106,7 +106,7 @@
   * url : /users/feed
   * cookie : access-token, refresh-token
   * param : uid, book_id, report
-  * return : true, false
+  * return : true
 
 ### 게시물 목록
 
@@ -122,7 +122,7 @@
   * url : /users/feed
   * cookie : access-token, refresh-token
   * param : feed_id, report
-  * return : true, false
+  * return : true
 
 ### 게시물 삭제
 
@@ -130,7 +130,7 @@
   * url : /users/feed
   * cookie : access-token, refresh-token
   * param : feed_id
-  * return : true, false
+  * return : true
 
 
 ## Comment
@@ -141,7 +141,7 @@
   * url : /users/comments
   * cookie : access-token, refresh-token
   * param : feed_uid, feed_id, comment
-  * return : true, false
+  * return : true
 
 ### 답글 작성
 
@@ -149,7 +149,7 @@
   * url : /users/comments
   * cookie : access-token, refresh-token
   * param : feed_uid, feed_id, comment_group, comment
-  * return : true, false
+  * return : true
 
 ### 댓글 목록
 
@@ -165,7 +165,7 @@
   * url : /users/comments
   * cookie : access-token, refresh-token
   * param : feed_uid, feed_id, comment_group, comment_type, comment
-  * return : true, false
+  * return : true
 
 ### 댓글 삭제
 
