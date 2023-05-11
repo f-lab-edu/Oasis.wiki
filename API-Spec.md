@@ -138,41 +138,41 @@
 ### 댓글 작성
 
   * method : POST
-  * url : /comments/{uid}/{feed_id}
+  * url : /users/comments
   * cookie : access-token, refresh-token
-  * param : comment_uid, comment
+  * param : feed_uid, feed_id, comment
   * return : -
 
 ### 답글 작성
 
   * method : POST
-  * url : /comments/{uid}/{feed_id}/{comment_group}
+  * url : /users/comments
   * cookie : access-token, refresh-token
-  * param : comment
+  * param : feed_uid, feed_id, comment_group, comment
   * return : -
 
 ### 댓글 목록
 
   * method : GET
-  * url : /comments/{uid}/{feed_id}
+  * url : /users/comments
   * cookie : access-token, refresh-token
-  * param : path variable
+  * param : feed_uid, feed_id
   * return : comment_array(comment_group, comment_type, comment_uid, write_date, comment, comment_like)
 
 ### 댓글 수정
 
   * method : PATCH
-  * url : /comments/{uid}/{feed_id}/{comment_group}/{comment_type}
+  * url : /users/comments
   * cookie : access-token, refresh-token
-  * param : comment
+  * param : feed_uid, feed_id, comment_group, comment_type, comment
   * return : -
 
 ### 댓글 삭제
 
   * method : DELETE
-  * url : /comments/{uid}/{feed_id}/{comment_group}/{comment_type}
+  * url : /users/comments
   * cookie : access-token, refresh-token
-  * param : -
+  * param : feed_uid, feed_id, comment_group, comment_type
   * return : -
 
 
