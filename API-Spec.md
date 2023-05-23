@@ -9,7 +9,7 @@
 ### 닉네임 중복 체크
 
   * method : GET
-  * url : /profile/users/nickname/duplicate/{nickname}
+  * url : /users/profiles/duplicate/{nickname}
   * cookie : access-token, refresh-token
   * param : -
   * return : true, false
@@ -17,15 +17,15 @@
 ### 프로필 생성
 
   * method : POST
-  * url : /account/join
+  * url : /users/profile
   * cookie : access-token, refresh-token
   * param : nickname, introduce, category_id_array
   * return : -
 
 ### 프로필 요청
 
-  * method : POST
-  * url : /account/info
+  * method : GET
+  * url : /users/profile
   * cookie : access-token, refresh-token
   * param : -
   * return : nickname, introduce, category_id_array, access-token
@@ -33,7 +33,7 @@
 ### 프로필 수정
 
   * method : PATCH
-  * url : /account/modify
+  * url : /users/profile
   * cookie : access-token, refresh-token
   * param : introduce, category_id_array
   * return : -
@@ -41,7 +41,7 @@
 ### 비밀번호 찾기
 
   * method : POST
-  * url : /account/find
+  * url : /users/profile/password
   * cookie : access-token, refresh-token
   * param : -
   * return : true, false
@@ -65,7 +65,7 @@
 ### 가입 요청
 
   * method : POST
-  * url : /account/join/social
+  * url : /auth/join
   * cookie : access-token, refresh-token
   * param : password, socialYn
   * return : -
