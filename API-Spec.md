@@ -4,43 +4,38 @@
 * data-type : json
 
 
-## Account
+## Profile
 
-### 중복 체크
+### 닉네임 중복 체크
 
   * method : GET
-  * url : /account/duplicate/{email | nickname}
-  * param : email, nickname
+  * url : /profile/users/nickname/duplicate/{nickname}
+  * cookie : access-token, refresh-token
+  * param : -
   * return : true, false
 
-### 가입 요청
+### 프로필 생성
 
   * method : POST
-  * url : /account/join/default
-  * param : email, nickname, password(encryption), introduce, category_id_array
+  * url : /account/join
+  * cookie : access-token, refresh-token
+  * param : nickname, introduce, category_id_array
   * return : -
 
-### 가입 요청(Social API)
-
-  * method : POST
-  * url : /account/join/social
-  * param : email, nickname, introduce, category_id_array
-  * return : -
-
-### 정보 요청
+### 프로필 요청
 
   * method : POST
   * url : /account/info
   * cookie : access-token, refresh-token
-  * param : email
+  * param : -
   * return : nickname, introduce, category_id_array, access-token
 
-### 정보 수정
+### 프로필 수정
 
   * method : PATCH
   * url : /account/modify
   * cookie : access-token, refresh-token
-  * param : email, introduce, category_id_array, access-token
+  * param : introduce, category_id_array
   * return : -
 
 ### 비밀번호 찾기
@@ -48,7 +43,7 @@
   * method : POST
   * url : /account/find
   * cookie : access-token, refresh-token
-  * param : email
+  * param : -
   * return : true, false
 
 
@@ -66,6 +61,14 @@
   * method : POST
   * url : /auth/login/google
   * return : google login url
+
+### 가입 요청
+
+  * method : POST
+  * url : /account/join/social
+  * cookie : access-token, refresh-token
+  * param : password, socialYn
+  * return : -
 
 
 ## Book
