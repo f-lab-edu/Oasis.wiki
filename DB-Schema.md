@@ -26,7 +26,7 @@
 
 ## User Schema ERD
 
-<img width="1454" alt="스크린샷 2023-04-14 오후 4 46 36" src="https://user-images.githubusercontent.com/43961064/231979033-cd351f8c-7763-49b9-ba49-c3f8f13f6ed0.png">
+<img width="1512" alt="스크린샷 2023-06-01 오후 5 19 44" src="https://github.com/f-lab-edu/Oasis/assets/43961064/431b2093-cb6e-49e2-b9cd-c24b03c1025b">
 
 ### USER_INFO
 
