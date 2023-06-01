@@ -26,7 +26,7 @@
 
 ## User Schema ERD
 
-<img width="1512" alt="스크린샷 2023-06-01 오후 5 19 44" src="https://github.com/f-lab-edu/Oasis/assets/43961064/431b2093-cb6e-49e2-b9cd-c24b03c1025b">
+<img width="1473" alt="스크린샷 2023-06-01 오후 5 32 39" src="https://github.com/f-lab-edu/Oasis/assets/43961064/305120d9-38c3-4957-ab1d-15c789899ba3">
 
 ### USER_INFO
 
