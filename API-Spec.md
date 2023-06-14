@@ -12,7 +12,7 @@
   * url : /users/profiles/duplicate/{nickname}
   * cookie : access-token, refresh-token
   * param : -
-  * return : true, false
+  * return : boolean
 
 ### 프로필 생성
 
@@ -20,7 +20,7 @@
   * url : /users/profile
   * cookie : access-token, refresh-token
   * param : nickname, introduce, category_id_array
-  * return : -
+  * return : result, message
 
 ### 프로필 요청
 
@@ -44,7 +44,7 @@
   * url : /users/profile/password
   * cookie : access-token, refresh-token
   * param : -
-  * return : true, false
+  * return : boolean
 
 
 ## Auth
@@ -176,7 +176,7 @@
   * url : /users/comments
   * cookie : access-token, refresh-token
   * param : feed_uid, feed_id, comment_group, comment_type
-  * return : true, false
+  * return : boolean
 
 
 ## Follow
