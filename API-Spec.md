@@ -179,55 +179,34 @@
   * return : boolean
 
 
-## Follow
+## User Relation
 
 ### 추천
 
   * method : POST
-  * url : /follow
+  * url : /users/relation/recommend
   * cookie : access-token, refresh-token
-  * param : email
-  * return : user_array(email[hidden], nickname, avatar_url)
+  * param : -
+  * return : array(uid)
 
-### 팔로잉
+### 목록 보기
+  * method : GET
+  * url : /users/relation
+  * cookie : access-token, refresh-token
+  * param : relationType(FOLLOW/BLACK_LIST)
+  * return : array(uid)
 
+### 생성
   * method : POST
-  * url : /follow/add
+  * url : /users/relation
   * cookie : access-token, refresh-token
-  * param : uid, relation_user
+  * param : relationUser, relationType(FOLLOW/BLACK_LIST)
   * return : -
 
-### 팔로잉 취소
+### 삭제
 
   * method : DELETE
-  * url : /follow/remove
+  * url : /users/relation
   * cookie : access-token, refresh-token
-  * param : uid, relation_user
-  * return : -
-
-
-## Black List
-
-### 차단 목록
-
-  * method : POST
-  * url : /black_list
-  * cookie : access-token, refresh-token
-  * param : email
-  * return : user_array(uid, nickname, avatar_url)
-
-### 차단 목록 추가
-
-  * method : POST
-  * url : /black_list/add
-  * cookie : access-token, refresh-token
-  * param : uid, relation_user
-  * return : -
-
-### 차단 목록 삭제
-
-  * method : DELETE
-  * url : /black_list/remove
-  * cookie : access-token, refresh-token
-  * param : uid, relation_user
+  * param : relation_user
   * return : -
