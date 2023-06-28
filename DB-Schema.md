@@ -36,7 +36,7 @@
 ### USER_RELATION
 
 * RELATION_USER : User와 Follower/Black List 중 하나의 관계를 가진 User의 UID
-* RELATION_TYPE : Follower/BlackList
+* RELATION_TYPE : FOLLOW/BLACK_LIST
 * UID의 외래키 제약 조건에 Delete Cascade 설정
 
 ### FEED
