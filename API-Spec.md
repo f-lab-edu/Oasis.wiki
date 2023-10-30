@@ -4,7 +4,7 @@
 * data-type : json
 
 
-## Profile
+## Profile
 
 ### 닉네임 중복 체크
 
